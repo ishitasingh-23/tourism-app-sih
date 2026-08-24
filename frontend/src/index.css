@@ -1,0 +1,105 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Fjalla+One&family=Work+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap");
+
+@theme {
+  --font-display: "Fjalla One", sans-serif;
+  --font-body: "Work Sans", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+
+  --color-paper: #efe6d2;
+  --color-ink: #201d16;
+  --color-dusk: #1e4b4b;
+  --color-dusk-light: #2c6b6b;
+  --color-ochre: #d98e2b;
+  --color-ochre-light: #f0ac52;
+  --color-rust: #a63d2f;
+  --color-moss: #4c6444;
+  --color-cream: #f7f1e4;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: 0.02em;
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+/* milestone marker - the signature element: circular route-stone badge */
+.milestone {
+  position: relative;
+  width: 3.25rem;
+  height: 3.25rem;
+  border-radius: 9999px;
+  background: var(--color-dusk);
+  color: var(--color-cream);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  border: 3px solid var(--color-ochre);
+  box-shadow: 0 2px 0 rgba(32, 29, 22, 0.25);
+  flex-shrink: 0;
+}
+
+.route-line {
+  width: 3px;
+  flex: 1;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    var(--color-ochre) 0,
+    var(--color-ochre) 8px,
+    transparent 8px,
+    transparent 16px
+  );
+  margin: 0 auto;
+}
+
+/* ticket-stub card for vendor marketplace */
+.ticket {
+  position: relative;
+  background: var(--color-cream);
+  border: 1.5px solid var(--color-ink);
+}
+.ticket::before,
+.ticket::after {
+  content: "";
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  background: var(--color-paper);
+  border-radius: 9999px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+.ticket::before {
+  left: -8px;
+}
+.ticket::after {
+  right: -8px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

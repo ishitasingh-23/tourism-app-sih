@@ -1,0 +1,1125 @@
+[
+  {
+    "id": "d1",
+    "name": "Hampi",
+    "state": "Karnataka",
+    "category": [
+      "heritage",
+      "adventure"
+    ],
+    "crowdLevel": "medium",
+    "sustainabilityScore": 8,
+    "bestMonths": [
+      "Oct",
+      "Nov",
+      "Dec",
+      "Jan",
+      "Feb"
+    ],
+    "budgetPerDay": 1800,
+    "lat": 15.335,
+    "lng": 76.46,
+    "tagline": "Boulder-strewn ruins of a fallen empire",
+    "description": "UNESCO World Heritage site with 14th-century temple ruins among giant granite boulders.",
+    "nearbyPlaces": [
+      {
+        "name": "Anegundi Village",
+        "distanceKm": 5,
+        "description": "Older than Hampi itself, quieter, coracle rides on the Tungabhadra"
+      },
+      {
+        "name": "Daroji Sloth Bear Sanctuary",
+        "distanceKm": 18,
+        "description": "Evening sloth bear sightings in the scrubland"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Hampi Boulders Resort",
+        "tier": "mid",
+        "pricePerNight": 3200
+      },
+      {
+        "name": "Clarks Inn Hampi",
+        "tier": "budget",
+        "pricePerNight": 1500
+      }
+    ],
+    "crowdPercent": 60,
+    "visitorsToday": 19,
+    "viewingNow": 3,
+    "rating": 4.7,
+    "reviewCount": 278
+  },
+  {
+    "id": "d8",
+    "name": "Munnar",
+    "state": "Kerala",
+    "category": [
+      "mountains",
+      "nature"
+    ],
+    "crowdLevel": "high",
+    "sustainabilityScore": 6,
+    "bestMonths": [
+      "Sep",
+      "Oct",
+      "Nov",
+      "Dec",
+      "Jan"
+    ],
+    "budgetPerDay": 2400,
+    "lat": 10.0889,
+    "lng": 77.0595,
+    "tagline": "Tea-carpeted hills of the Western Ghats",
+    "description": "Rolling tea estates and misty viewpoints; weekend traffic on ghat roads is real.",
+    "nearbyPlaces": [
+      {
+        "name": "Eravikulam National Park",
+        "distanceKm": 15,
+        "description": "Home to the endangered Nilgiri Tahr"
+      },
+      {
+        "name": "Top Station viewpoint",
+        "distanceKm": 32,
+        "description": "Border viewpoint into Tamil Nadu's grasslands"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Munnar Tea Country Resort",
+        "tier": "mid",
+        "pricePerNight": 3500
+      },
+      {
+        "name": "Zostel Munnar",
+        "tier": "budget",
+        "pricePerNight": 900
+      }
+    ],
+    "crowdPercent": 72,
+    "visitorsToday": 182,
+    "viewingNow": 8,
+    "rating": 4.7,
+    "reviewCount": 586
+  },
+  {
+    "id": "d9",
+    "name": "Gavi Forest",
+    "state": "Kerala",
+    "category": [
+      "nature",
+      "offbeat",
+      "adventure"
+    ],
+    "crowdLevel": "very low",
+    "sustainabilityScore": 10,
+    "bestMonths": [
+      "Sep",
+      "Oct",
+      "Nov",
+      "Dec"
+    ],
+    "budgetPerDay": 2100,
+    "lat": 9.4,
+    "lng": 77.15,
+    "tagline": "Permit-only rainforest eco-tourism",
+    "description": "Kerala Forest Dept caps daily visitors, keeping this rainforest reserve genuinely wild.",
+    "nearbyPlaces": [
+      {
+        "name": "Vandiperiyar tea gardens",
+        "distanceKm": 25,
+        "description": "Working tea estate with factory tours"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Gavi Eco Camp (Forest Dept)",
+        "tier": "mid",
+        "pricePerNight": 3200
+      }
+    ],
+    "crowdPercent": 7,
+    "visitorsToday": 80,
+    "viewingNow": 29,
+    "rating": 4.2,
+    "reviewCount": 123
+  },
+  {
+    "id": "d11",
+    "name": "Alleppey Backwaters",
+    "state": "Kerala",
+    "category": [
+      "nature",
+      "offbeat"
+    ],
+    "crowdLevel": "medium",
+    "sustainabilityScore": 7,
+    "bestMonths": [
+      "Nov",
+      "Dec",
+      "Jan",
+      "Feb"
+    ],
+    "budgetPerDay": 2800,
+    "lat": 9.4981,
+    "lng": 76.3388,
+    "tagline": "Houseboats through palm-fringed canals",
+    "description": "A slow drift through Kerala's backwater villages, coconut groves, and paddy fields below sea level.",
+    "nearbyPlaces": [
+      {
+        "name": "Kumarakom Bird Sanctuary",
+        "distanceKm": 16,
+        "description": "Migratory birds on Vembanad Lake"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Lake Palace Houseboats",
+        "tier": "mid",
+        "pricePerNight": 4500
+      },
+      {
+        "name": "Backwater Ripples Homestay",
+        "tier": "budget",
+        "pricePerNight": 1800
+      }
+    ],
+    "crowdPercent": 46,
+    "visitorsToday": 34,
+    "viewingNow": 34,
+    "rating": 4.6,
+    "reviewCount": 602
+  },
+  {
+    "id": "d12",
+    "name": "Ooty",
+    "state": "Tamil Nadu",
+    "category": [
+      "mountains",
+      "nature"
+    ],
+    "crowdLevel": "high",
+    "sustainabilityScore": 6,
+    "bestMonths": [
+      "Sep",
+      "Oct",
+      "Nov",
+      "Mar",
+      "Apr"
+    ],
+    "budgetPerDay": 2300,
+    "lat": 11.4102,
+    "lng": 76.695,
+    "tagline": "Nilgiri hill station, toy train and tea",
+    "description": "Colonial-era hill station famous for its narrow-gauge mountain railway and botanical gardens.",
+    "nearbyPlaces": [
+      {
+        "name": "Coonoor",
+        "distanceKm": 19,
+        "description": "Quieter sister hill town with Sim's Park"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Sterling Ooty Elk Hill",
+        "tier": "mid",
+        "pricePerNight": 3800
+      },
+      {
+        "name": "YWCA Anandagiri",
+        "tier": "budget",
+        "pricePerNight": 1200
+      }
+    ],
+    "crowdPercent": 71,
+    "visitorsToday": 773,
+    "viewingNow": 28,
+    "rating": 4.4,
+    "reviewCount": 631
+  },
+  {
+    "id": "d13",
+    "name": "Pondicherry",
+    "state": "Puducherry",
+    "category": [
+      "culture",
+      "beach",
+      "offbeat"
+    ],
+    "crowdLevel": "medium",
+    "sustainabilityScore": 7,
+    "bestMonths": [
+      "Oct",
+      "Nov",
+      "Dec",
+      "Jan",
+      "Feb"
+    ],
+    "budgetPerDay": 2200,
+    "lat": 11.9416,
+    "lng": 79.8083,
+    "tagline": "French Quarter cafes and quiet promenades",
+    "description": "Pastel colonial buildings, Auroville nearby, and a laid-back cafe culture along the Bay of Bengal.",
+    "nearbyPlaces": [
+      {
+        "name": "Auroville",
+        "distanceKm": 10,
+        "description": "Experimental universal township and the Matrimandir"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Ocean Spray Pondicherry",
+        "tier": "mid",
+        "pricePerNight": 3600
+      },
+      {
+        "name": "Coloniale Heritage Guesthouse",
+        "tier": "budget",
+        "pricePerNight": 1600
+      }
+    ],
+    "crowdPercent": 48,
+    "visitorsToday": 108,
+    "viewingNow": 2,
+    "rating": 4.7,
+    "reviewCount": 191
+  },
+  {
+    "id": "d3",
+    "name": "Goa (Baga-Calangute belt)",
+    "state": "Goa",
+    "category": [
+      "beach",
+      "nightlife"
+    ],
+    "crowdLevel": "very high",
+    "sustainabilityScore": 4,
+    "bestMonths": [
+      "Nov",
+      "Dec",
+      "Jan",
+      "Feb"
+    ],
+    "budgetPerDay": 3000,
+    "lat": 15.5524,
+    "lng": 73.7519,
+    "tagline": "Goa's most famous (and most crowded) beaches",
+    "description": "The classic Goa beach strip \u2014 buzzing shacks, water sports, nightlife.",
+    "nearbyPlaces": [
+      {
+        "name": "Fort Aguada",
+        "distanceKm": 8,
+        "description": "17th-century Portuguese fort with lighthouse"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Taj Fort Aguada",
+        "tier": "luxury",
+        "pricePerNight": 12000
+      },
+      {
+        "name": "Baga Beach Resort",
+        "tier": "budget",
+        "pricePerNight": 1800
+      }
+    ],
+    "crowdPercent": 99,
+    "visitorsToday": 472,
+    "viewingNow": 23,
+    "rating": 4.4,
+    "reviewCount": 248
+  },
+  {
+    "id": "d4",
+    "name": "Agonda Beach",
+    "state": "Goa",
+    "category": [
+      "beach",
+      "offbeat"
+    ],
+    "crowdLevel": "low",
+    "sustainabilityScore": 8,
+    "bestMonths": [
+      "Nov",
+      "Dec",
+      "Jan",
+      "Feb",
+      "Mar"
+    ],
+    "budgetPerDay": 2000,
+    "lat": 15.0464,
+    "lng": 73.9862,
+    "tagline": "The quiet Goan beach 40 minutes south",
+    "description": "Turtle-nesting beach with laid-back shacks and none of North Goa's crowd.",
+    "nearbyPlaces": [
+      {
+        "name": "Cabo de Rama Fort",
+        "distanceKm": 9,
+        "description": "Cliffside ruined fort, near-empty at sunset"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Agonda Coco Huts",
+        "tier": "mid",
+        "pricePerNight": 1800
+      },
+      {
+        "name": "Dunes Holiday Village",
+        "tier": "budget",
+        "pricePerNight": 1200
+      }
+    ],
+    "crowdPercent": 25,
+    "visitorsToday": 18,
+    "viewingNow": 7,
+    "rating": 4.5,
+    "reviewCount": 395
+  },
+  {
+    "id": "d14",
+    "name": "Mumbai",
+    "state": "Maharashtra",
+    "category": [
+      "culture",
+      "heritage"
+    ],
+    "crowdLevel": "very high",
+    "sustainabilityScore": 5,
+    "bestMonths": [
+      "Oct",
+      "Nov",
+      "Dec",
+      "Jan",
+      "Feb"
+    ],
+    "budgetPerDay": 3500,
+    "lat": 19.076,
+    "lng": 72.8777,
+    "tagline": "Gateway of India and the city that never sleeps",
+    "description": "Colonial architecture, street food, Bollywood buzz, and the country's financial pulse.",
+    "nearbyPlaces": [
+      {
+        "name": "Elephanta Caves",
+        "distanceKm": 10,
+        "description": "Ferry ride to 6th-century rock-cut cave temples"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Taj Mahal Palace",
+        "tier": "luxury",
+        "pricePerNight": 18000
+      },
+      {
+        "name": "Backpacker Panda Colaba",
+        "tier": "budget",
+        "pricePerNight": 1400
+      }
+    ],
+    "crowdPercent": 93,
+    "visitorsToday": 658,
+    "viewingNow": 18,
+    "rating": 4.8,
+    "reviewCount": 498
+  },
+  {
+    "id": "d15",
+    "name": "Rann of Kutch",
+    "state": "Gujarat",
+    "category": [
+      "offbeat",
+      "culture",
+      "nature"
+    ],
+    "crowdLevel": "low",
+    "sustainabilityScore": 8,
+    "bestMonths": [
+      "Nov",
+      "Dec",
+      "Jan",
+      "Feb"
+    ],
+    "budgetPerDay": 2600,
+    "lat": 23.7337,
+    "lng": 69.8597,
+    "tagline": "White salt desert under a full moon",
+    "description": "Vast white salt flats that host the Rann Utsav festival, plus nearby craft villages.",
+    "nearbyPlaces": [
+      {
+        "name": "Kalo Dungar (Black Hill)",
+        "distanceKm": 85,
+        "description": "Highest point in Kutch, views into Pakistan border area"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Rann Utsav Tent City",
+        "tier": "mid",
+        "pricePerNight": 4000
+      },
+      {
+        "name": "Shaam-e-Sarhad Village Resort",
+        "tier": "budget",
+        "pricePerNight": 2200
+      }
+    ],
+    "crowdPercent": 32,
+    "visitorsToday": 20,
+    "viewingNow": 26,
+    "rating": 4.3,
+    "reviewCount": 328
+  },
+  {
+    "id": "d2",
+    "name": "Spiti Valley",
+    "state": "Himachal Pradesh",
+    "category": [
+      "mountains",
+      "adventure",
+      "offbeat"
+    ],
+    "crowdLevel": "low",
+    "sustainabilityScore": 9,
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "budgetPerDay": 2200,
+    "lat": 32.2461,
+    "lng": 78.0349,
+    "tagline": "Cold desert villages under Himalayan peaks",
+    "description": "Remote high-altitude valley with Buddhist monasteries and homestays run by local families.",
+    "nearbyPlaces": [
+      {
+        "name": "Key Monastery",
+        "distanceKm": 12,
+        "description": "Largest monastery in Spiti, perched on a hilltop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Spiti Valley Homestay Network",
+        "tier": "budget",
+        "pricePerNight": 1200
+      },
+      {
+        "name": "The Fern Himalayan Spiti",
+        "tier": "mid",
+        "pricePerNight": 4200
+      }
+    ],
+    "crowdPercent": 35,
+    "visitorsToday": 84,
+    "viewingNow": 25,
+    "rating": 4.6,
+    "reviewCount": 99
+  },
+  {
+    "id": "d6",
+    "name": "Taj Mahal, Agra",
+    "state": "Uttar Pradesh",
+    "category": [
+      "heritage"
+    ],
+    "crowdLevel": "very high",
+    "sustainabilityScore": 5,
+    "bestMonths": [
+      "Oct",
+      "Nov",
+      "Dec",
+      "Jan",
+      "Feb",
+      "Mar"
+    ],
+    "budgetPerDay": 2500,
+    "lat": 27.1751,
+    "lng": 78.0421,
+    "tagline": "The obvious icon, and the obvious crowd",
+    "description": "India's most visited monument \u2014 best paired with a nearby offbeat stop to spread footfall.",
+    "nearbyPlaces": [
+      {
+        "name": "Agra Fort",
+        "distanceKm": 3,
+        "description": "Red sandstone Mughal fort overlooking the Yamuna"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "The Oberoi Amarvilas",
+        "tier": "luxury",
+        "pricePerNight": 25000
+      },
+      {
+        "name": "Hotel Taj Resorts",
+        "tier": "budget",
+        "pricePerNight": 1600
+      }
+    ],
+    "crowdPercent": 88,
+    "visitorsToday": 717,
+    "viewingNow": 16,
+    "rating": 4.7,
+    "reviewCount": 109
+  },
+  {
+    "id": "d7",
+    "name": "Chambal Safari, Bateshwar",
+    "state": "Uttar Pradesh",
+    "category": [
+      "nature",
+      "offbeat"
+    ],
+    "crowdLevel": "very low",
+    "sustainabilityScore": 9,
+    "bestMonths": [
+      "Oct",
+      "Nov",
+      "Dec",
+      "Jan",
+      "Feb",
+      "Mar"
+    ],
+    "budgetPerDay": 1600,
+    "lat": 26.8467,
+    "lng": 79.2229,
+    "tagline": "Gharial-spotting an hour from the Taj crowd",
+    "description": "River safari for gharials and dolphins, plus riverside temples, 70km from Agra, near tourist-free.",
+    "nearbyPlaces": [
+      {
+        "name": "Bateshwar Temple Complex",
+        "distanceKm": 2,
+        "description": "108 riverside Shiva temples"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Chambal Safari Lodge",
+        "tier": "mid",
+        "pricePerNight": 5500
+      }
+    ],
+    "crowdPercent": 12,
+    "visitorsToday": 115,
+    "viewingNow": 8,
+    "rating": 4.5,
+    "reviewCount": 492
+  },
+  {
+    "id": "d16",
+    "name": "Jaipur",
+    "state": "Rajasthan",
+    "category": [
+      "heritage",
+      "culture"
+    ],
+    "crowdLevel": "high",
+    "sustainabilityScore": 6,
+    "bestMonths": [
+      "Oct",
+      "Nov",
+      "Dec",
+      "Jan",
+      "Feb"
+    ],
+    "budgetPerDay": 2400,
+    "lat": 26.9124,
+    "lng": 75.7873,
+    "tagline": "The Pink City's forts and bazaars",
+    "description": "Amber Fort, City Palace, and lanes of block-print and gemstone shops.",
+    "nearbyPlaces": [
+      {
+        "name": "Amber Fort",
+        "distanceKm": 11,
+        "description": "Hilltop fort with elephant rides and mirror palace"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Rambagh Palace",
+        "tier": "luxury",
+        "pricePerNight": 20000
+      },
+      {
+        "name": "Zostel Jaipur",
+        "tier": "budget",
+        "pricePerNight": 800
+      }
+    ],
+    "crowdPercent": 85,
+    "visitorsToday": 894,
+    "viewingNow": 25,
+    "rating": 4.3,
+    "reviewCount": 391
+  },
+  {
+    "id": "d17",
+    "name": "Udaipur",
+    "state": "Rajasthan",
+    "category": [
+      "heritage",
+      "culture"
+    ],
+    "crowdLevel": "medium",
+    "sustainabilityScore": 7,
+    "bestMonths": [
+      "Oct",
+      "Nov",
+      "Dec",
+      "Jan",
+      "Feb",
+      "Mar"
+    ],
+    "budgetPerDay": 2600,
+    "lat": 24.5854,
+    "lng": 73.7125,
+    "tagline": "City of Lakes, City Palace reflected in water",
+    "description": "Whitewashed havelis around Lake Pichola, often called the most romantic city in India.",
+    "nearbyPlaces": [
+      {
+        "name": "Kumbhalgarh Fort",
+        "distanceKm": 82,
+        "description": "Second-longest wall in the world after the Great Wall of China"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Taj Lake Palace",
+        "tier": "luxury",
+        "pricePerNight": 22000
+      },
+      {
+        "name": "Backpackers Zone Udaipur",
+        "tier": "budget",
+        "pricePerNight": 900
+      }
+    ],
+    "crowdPercent": 46,
+    "visitorsToday": 90,
+    "viewingNow": 19,
+    "rating": 4.7,
+    "reviewCount": 101
+  },
+  {
+    "id": "d18",
+    "name": "Rishikesh",
+    "state": "Uttarakhand",
+    "category": [
+      "adventure",
+      "offbeat",
+      "nature"
+    ],
+    "crowdLevel": "medium",
+    "sustainabilityScore": 7,
+    "bestMonths": [
+      "Sep",
+      "Oct",
+      "Nov",
+      "Feb",
+      "Mar"
+    ],
+    "budgetPerDay": 1700,
+    "lat": 30.0869,
+    "lng": 78.2676,
+    "tagline": "Yoga capital and whitewater rafting on the Ganges",
+    "description": "Ashrams, suspension bridges, and Grade II-IV rafting rapids on the Ganges.",
+    "nearbyPlaces": [
+      {
+        "name": "Neer Garh Waterfall",
+        "distanceKm": 7,
+        "description": "Short trek to a forest waterfall"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Ganga Kinare Rishikesh",
+        "tier": "mid",
+        "pricePerNight": 3200
+      },
+      {
+        "name": "Zostel Rishikesh",
+        "tier": "budget",
+        "pricePerNight": 700
+      }
+    ],
+    "crowdPercent": 59,
+    "visitorsToday": 86,
+    "viewingNow": 12,
+    "rating": 4.6,
+    "reviewCount": 278
+  },
+  {
+    "id": "d19",
+    "name": "Manali",
+    "state": "Himachal Pradesh",
+    "category": [
+      "mountains",
+      "adventure"
+    ],
+    "crowdLevel": "high",
+    "sustainabilityScore": 6,
+    "bestMonths": [
+      "Mar",
+      "Apr",
+      "May",
+      "Jun",
+      "Sep",
+      "Oct"
+    ],
+    "budgetPerDay": 2500,
+    "lat": 32.2432,
+    "lng": 77.1892,
+    "tagline": "Gateway to the high Himalayas",
+    "description": "Base for Rohtang Pass, Solang Valley adventure sports, and old-town cafes.",
+    "nearbyPlaces": [
+      {
+        "name": "Solang Valley",
+        "distanceKm": 14,
+        "description": "Paragliding, zorbing, and winter skiing"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "The Himalayan",
+        "tier": "luxury",
+        "pricePerNight": 9500
+      },
+      {
+        "name": "Zostel Old Manali",
+        "tier": "budget",
+        "pricePerNight": 750
+      }
+    ],
+    "crowdPercent": 70,
+    "visitorsToday": 513,
+    "viewingNow": 26,
+    "rating": 4.4,
+    "reviewCount": 598
+  },
+  {
+    "id": "d20",
+    "name": "Delhi (Old Delhi heritage walk)",
+    "state": "Delhi",
+    "category": [
+      "heritage",
+      "culture"
+    ],
+    "crowdLevel": "very high",
+    "sustainabilityScore": 5,
+    "bestMonths": [
+      "Oct",
+      "Nov",
+      "Dec",
+      "Jan",
+      "Feb"
+    ],
+    "budgetPerDay": 2000,
+    "lat": 28.6562,
+    "lng": 77.241,
+    "tagline": "Mughal-era lanes, Jama Masjid, street food",
+    "description": "Red Fort, Chandni Chowk's food lanes, and centuries of layered history.",
+    "nearbyPlaces": [
+      {
+        "name": "Humayun's Tomb",
+        "distanceKm": 9,
+        "description": "Precursor to the Taj Mahal's design"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "The Imperial New Delhi",
+        "tier": "luxury",
+        "pricePerNight": 15000
+      },
+      {
+        "name": "Zostel Delhi",
+        "tier": "budget",
+        "pricePerNight": 900
+      }
+    ],
+    "crowdPercent": 91,
+    "visitorsToday": 741,
+    "viewingNow": 22,
+    "rating": 4.8,
+    "reviewCount": 85
+  },
+  {
+    "id": "d5",
+    "name": "Majuli Island",
+    "state": "Assam",
+    "category": [
+      "culture",
+      "offbeat",
+      "nature"
+    ],
+    "crowdLevel": "very low",
+    "sustainabilityScore": 9,
+    "bestMonths": [
+      "Oct",
+      "Nov",
+      "Dec",
+      "Jan",
+      "Feb"
+    ],
+    "budgetPerDay": 1500,
+    "lat": 26.9526,
+    "lng": 94.1736,
+    "tagline": "World's largest river island, Vaishnavite monasteries",
+    "description": "Brahmaputra river island with centuries-old satras and mask-making villages.",
+    "nearbyPlaces": [
+      {
+        "name": "Samaguri Satra",
+        "distanceKm": 6,
+        "description": "Mask-making monastery workshop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "La Maison de Ananda",
+        "tier": "mid",
+        "pricePerNight": 2800
+      },
+      {
+        "name": "Majuli Eco Homestay",
+        "tier": "budget",
+        "pricePerNight": 900
+      }
+    ],
+    "crowdPercent": 12,
+    "visitorsToday": 110,
+    "viewingNow": 4,
+    "rating": 4.8,
+    "reviewCount": 438
+  },
+  {
+    "id": "d10",
+    "name": "Khonoma Village",
+    "state": "Nagaland",
+    "category": [
+      "culture",
+      "offbeat",
+      "nature"
+    ],
+    "crowdLevel": "very low",
+    "sustainabilityScore": 10,
+    "bestMonths": [
+      "Oct",
+      "Nov",
+      "Dec"
+    ],
+    "budgetPerDay": 1400,
+    "lat": 25.6667,
+    "lng": 94.05,
+    "tagline": "India's first 'green village'",
+    "description": "A Naga Angami village that turned its hillside into a community wildlife sanctuary.",
+    "nearbyPlaces": [
+      {
+        "name": "Dz\u00fckou Valley trek base",
+        "distanceKm": 45,
+        "description": "Trailhead for the famed 'valley of flowers' trek"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Khonoma Green Village Stay",
+        "tier": "budget",
+        "pricePerNight": 800
+      }
+    ],
+    "crowdPercent": 13,
+    "visitorsToday": 13,
+    "viewingNow": 15,
+    "rating": 4.8,
+    "reviewCount": 608
+  },
+  {
+    "id": "d21",
+    "name": "Shillong",
+    "state": "Meghalaya",
+    "category": [
+      "mountains",
+      "nature",
+      "offbeat"
+    ],
+    "crowdLevel": "medium",
+    "sustainabilityScore": 8,
+    "bestMonths": [
+      "Oct",
+      "Nov",
+      "Mar",
+      "Apr",
+      "May"
+    ],
+    "budgetPerDay": 2000,
+    "lat": 25.5788,
+    "lng": 91.8933,
+    "tagline": "Scotland of the East, waterfalls and living root bridges",
+    "description": "Cool pine-forested hills, Khasi culture, and easy access to Cherrapunji's waterfalls.",
+    "nearbyPlaces": [
+      {
+        "name": "Elephant Falls",
+        "distanceKm": 12,
+        "description": "Three-tiered waterfall just outside the city"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Ri Kynjai Resort",
+        "tier": "mid",
+        "pricePerNight": 5000
+      },
+      {
+        "name": "Shillong Backpackers Hub",
+        "tier": "budget",
+        "pricePerNight": 700
+      }
+    ],
+    "crowdPercent": 50,
+    "visitorsToday": 32,
+    "viewingNow": 33,
+    "rating": 4.5,
+    "reviewCount": 497
+  },
+  {
+    "id": "d22",
+    "name": "Cherrapunji (Sohra)",
+    "state": "Meghalaya",
+    "category": [
+      "nature",
+      "adventure",
+      "offbeat"
+    ],
+    "crowdLevel": "low",
+    "sustainabilityScore": 9,
+    "bestMonths": [
+      "Oct",
+      "Nov",
+      "Mar",
+      "Apr"
+    ],
+    "budgetPerDay": 1900,
+    "lat": 25.2702,
+    "lng": 91.7323,
+    "tagline": "One of the wettest places on Earth",
+    "description": "Double-decker living root bridges, deep canyons, and waterfall-fed swimming holes.",
+    "nearbyPlaces": [
+      {
+        "name": "Double Decker Root Bridge",
+        "distanceKm": 15,
+        "description": "A 2-hour trek down into the canyon and back"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Cherrapunjee Holiday Resort",
+        "tier": "mid",
+        "pricePerNight": 2600
+      }
+    ],
+    "crowdPercent": 19,
+    "visitorsToday": 38,
+    "viewingNow": 10,
+    "rating": 4.4,
+    "reviewCount": 602
+  },
+  {
+    "id": "d23",
+    "name": "Darjeeling",
+    "state": "West Bengal",
+    "category": [
+      "mountains",
+      "culture"
+    ],
+    "crowdLevel": "high",
+    "sustainabilityScore": 6,
+    "bestMonths": [
+      "Mar",
+      "Apr",
+      "Oct",
+      "Nov"
+    ],
+    "budgetPerDay": 2100,
+    "lat": 27.041,
+    "lng": 88.2663,
+    "tagline": "Tea gardens and the toy train to Kanchenjunga views",
+    "description": "UNESCO-listed mountain railway, colonial hill station, and rows of tea estates.",
+    "nearbyPlaces": [
+      {
+        "name": "Tiger Hill sunrise point",
+        "distanceKm": 11,
+        "description": "Dawn views of Kanchenjunga, the world's third-highest peak"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Windamere Hotel",
+        "tier": "luxury",
+        "pricePerNight": 8500
+      },
+      {
+        "name": "Dekeling Hotel",
+        "tier": "budget",
+        "pricePerNight": 1400
+      }
+    ],
+    "crowdPercent": 82,
+    "visitorsToday": 309,
+    "viewingNow": 29,
+    "rating": 4.8,
+    "reviewCount": 436
+  },
+  {
+    "id": "d24",
+    "name": "Puri",
+    "state": "Odisha",
+    "category": [
+      "beach",
+      "culture",
+      "heritage"
+    ],
+    "crowdLevel": "medium",
+    "sustainabilityScore": 7,
+    "bestMonths": [
+      "Oct",
+      "Nov",
+      "Dec",
+      "Jan",
+      "Feb"
+    ],
+    "budgetPerDay": 1800,
+    "lat": 19.8135,
+    "lng": 85.8312,
+    "tagline": "Jagannath Temple and a working fishing beach",
+    "description": "Major pilgrimage town with a wide beach, famous for the annual Rath Yatra chariot festival.",
+    "nearbyPlaces": [
+      {
+        "name": "Konark Sun Temple",
+        "distanceKm": 35,
+        "description": "13th-century chariot-shaped UNESCO temple"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Mayfair Heritage Puri",
+        "tier": "mid",
+        "pricePerNight": 4200
+      },
+      {
+        "name": "Puri Beach Homestay",
+        "tier": "budget",
+        "pricePerNight": 1000
+      }
+    ],
+    "crowdPercent": 51,
+    "visitorsToday": 33,
+    "viewingNow": 10,
+    "rating": 4.6,
+    "reviewCount": 121
+  }
+]
